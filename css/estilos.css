@@ -1,0 +1,15 @@
+*, *::after, *::before {box-sizing: border-box;}
+
+body{
+      font-family: system-ui, sans-serif;
+      background-color: rgb(206, 208, 240);
+}
+
+
+header{
+    background-color: #7869ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+}   
